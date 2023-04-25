@@ -1,1 +1,3 @@
-Welcome to the matrix-helper-scripts wiki!
+# This should be a home page for the wiki
+
+It hopefully works
