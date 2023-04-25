@@ -9,6 +9,6 @@
 
   - [Kick_Users](kickusers/Kick_Users.md)
 
-  scripts
+  - scripts
     - [test](kickusers/scripts/test.md)
 
