@@ -2,14 +2,14 @@
 
 **AUTHPROVIDER**
 
-  - [get_matrix_users_by_auth_provider](authprovider/get_matrix_users_by_auth_provider)
-  - [mass_invite](authprovider/mass_invite)
-  - [test](authprovider/test)
+  - [get_matrix_users_by_auth_provider](get_matrix_users_by_auth_provider)
+  - [mass_invite](mass_invite)
+  - [test](test)
 
 **KICKUSERS**
 
-  - [Kick_Users](kickusers/Kick_Users)
+  - [Kick_Users](Kick_Users)
 
   - scripts
-    - [test](kickusers/scripts/test)
+    - [test](test)
 
